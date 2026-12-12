@@ -1,0 +1,3 @@
+# Lõi thuật toán (src/), main.py và tests/test_all.py chạy trực tiếp trên Python 3.10+ chuẩn.
+# Thư viện tuỳ chọn dưới đây chỉ dùng để đối chiếu chéo kết quả (không bắt buộc):
+networkx>=3.2.1
