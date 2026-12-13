@@ -1,0 +1,45 @@
+﻿ma_canh,dinh_dau,dinh_cuoi,tuyen_duong_thuc_te,loai_lan,suc_chua_xe_gio,luong_thuc_te_xe_gio,ty_le_tai_%,thuoc_min_cut
+E01,S,Vao_XVNT_Bac,Xô Viết Nghệ Tĩnh (Bắc - Cầu Bình Triệu),Cua_vao,2400,2400,100.0,False
+E02,S,Vao_XVNT_Nam,Xô Viết Nghệ Tĩnh (Nam - Thị Nghè/Q1),Cua_vao,2500,2350,94.0,False
+E03,S,Vao_DBP_Dong,Điện Biên Phủ (Đông - Cầu Sài Gòn),Cua_vao,2000,750,37.5,False
+E04,S,Vao_DBP_Tay,Điện Biên Phủ (Tây - Vòng xoay ĐBP),Cua_vao,2100,0,0.0,False
+E05,Vao_XVNT_Bac,XVNT_Bac_ReTrai,Xô Viết Nghệ Tĩnh (Bắc),Re_trai,550,550,100.0,False
+E06,Vao_XVNT_Bac,XVNT_Bac_DiThang,Xô Viết Nghệ Tĩnh (Bắc),Di_thang,1200,1200,100.0,False
+E07,Vao_XVNT_Bac,XVNT_Bac_RePhai,Xô Viết Nghệ Tĩnh (Bắc),Re_phai,700,650,92.9,False
+E08,Vao_XVNT_Nam,XVNT_Nam_ReTrai,Xô Viết Nghệ Tĩnh (Nam),Re_trai,550,550,100.0,False
+E09,Vao_XVNT_Nam,XVNT_Nam_DiThang,Xô Viết Nghệ Tĩnh (Nam),Di_thang,1250,1250,100.0,False
+E10,Vao_XVNT_Nam,XVNT_Nam_RePhai,Xô Viết Nghệ Tĩnh (Nam),Re_phai,750,550,73.3,False
+E11,Vao_DBP_Dong,DBP_Dong_ReTrai,Điện Biên Phủ (Đông),Re_trai,550,400,72.7,False
+E12,Vao_DBP_Dong,DBP_Dong_DiThang,Điện Biên Phủ (Đông),Di_thang,1000,250,25.0,False
+E13,Vao_DBP_Dong,DBP_Dong_RePhai,Điện Biên Phủ (Đông),Re_phai,600,100,16.7,False
+E14,Vao_DBP_Tay,DBP_Tay_ReTrai,Điện Biên Phủ (Tây),Re_trai,550,0,0.0,False
+E15,Vao_DBP_Tay,DBP_Tay_DiThang,Điện Biên Phủ (Tây),Di_thang,1050,0,0.0,False
+E16,Vao_DBP_Tay,DBP_Tay_RePhai,Điện Biên Phủ (Tây),Re_phai,600,0,0.0,False
+E17,XVNT_Bac_ReTrai,Ra_DBP_Dong,XVNT (Bắc) -> ĐBP (Đông),Ket_noi_trung_tam,450,450,100.0,False
+E18,XVNT_Bac_ReTrai,Ra_XVNT_Nam,XVNT (Bắc) -> XVNT (Nam),Ket_noi_trung_tam,200,100,50.0,False
+E19,XVNT_Bac_DiThang,Ra_XVNT_Nam,XVNT (Bắc) -> XVNT (Nam),Ket_noi_trung_tam,950,950,100.0,False
+E20,XVNT_Bac_DiThang,Ra_DBP_Tay,XVNT (Bắc) -> ĐBP (Tây),Ket_noi_trung_tam,300,250,83.3,False
+E21,XVNT_Bac_RePhai,Ra_DBP_Tay,XVNT (Bắc) -> ĐBP (Tây),Ket_noi_trung_tam,550,550,100.0,False
+E22,XVNT_Bac_RePhai,Ra_DBP_Dong,XVNT (Bắc) -> ĐBP (Đông),Ket_noi_trung_tam,200,100,50.0,False
+E23,XVNT_Nam_ReTrai,Ra_DBP_Tay,XVNT (Nam) -> ĐBP (Tây),Ket_noi_trung_tam,450,450,100.0,False
+E24,XVNT_Nam_ReTrai,Ra_XVNT_Bac,XVNT (Nam) -> XVNT (Bắc),Ket_noi_trung_tam,200,100,50.0,False
+E25,XVNT_Nam_DiThang,Ra_XVNT_Bac,XVNT (Nam) -> XVNT (Bắc),Ket_noi_trung_tam,1000,1000,100.0,False
+E26,XVNT_Nam_DiThang,Ra_DBP_Dong,XVNT (Nam) -> ĐBP (Đông),Ket_noi_trung_tam,300,250,83.3,False
+E27,XVNT_Nam_RePhai,Ra_DBP_Dong,XVNT (Nam) -> ĐBP (Đông),Ket_noi_trung_tam,550,500,90.9,False
+E28,XVNT_Nam_RePhai,Ra_DBP_Tay,XVNT (Nam) -> ĐBP (Tây),Ket_noi_trung_tam,200,50,25.0,False
+E29,DBP_Dong_ReTrai,Ra_XVNT_Nam,ĐBP (Đông) -> XVNT (Nam),Ket_noi_trung_tam,400,400,100.0,False
+E30,DBP_Dong_ReTrai,Ra_DBP_Tay,ĐBP (Đông) -> ĐBP (Tây),Ket_noi_trung_tam,200,0,0.0,False
+E31,DBP_Dong_DiThang,Ra_DBP_Tay,ĐBP (Đông) -> ĐBP (Tây),Ket_noi_trung_tam,800,0,0.0,False
+E32,DBP_Dong_DiThang,Ra_XVNT_Bac,ĐBP (Đông) -> XVNT (Bắc),Ket_noi_trung_tam,250,250,100.0,False
+E33,DBP_Dong_RePhai,Ra_XVNT_Bac,ĐBP (Đông) -> XVNT (Bắc),Ket_noi_trung_tam,500,50,10.0,False
+E34,DBP_Dong_RePhai,Ra_XVNT_Nam,ĐBP (Đông) -> XVNT (Nam),Ket_noi_trung_tam,150,50,33.3,False
+E35,DBP_Tay_ReTrai,Ra_XVNT_Bac,ĐBP (Tây) -> XVNT (Bắc),Ket_noi_trung_tam,400,0,0.0,False
+E36,DBP_Tay_ReTrai,Ra_DBP_Dong,ĐBP (Tây) -> ĐBP (Đông),Ket_noi_trung_tam,200,0,0.0,False
+E37,DBP_Tay_DiThang,Ra_DBP_Dong,ĐBP (Tây) -> ĐBP (Đông),Ket_noi_trung_tam,850,0,0.0,False
+E38,DBP_Tay_DiThang,Ra_XVNT_Nam,ĐBP (Tây) -> XVNT (Nam),Ket_noi_trung_tam,250,0,0.0,False
+E39,DBP_Tay_RePhai,Ra_XVNT_Nam,ĐBP (Tây) -> XVNT (Nam),Ket_noi_trung_tam,500,0,0.0,False
+E40,DBP_Tay_RePhai,Ra_XVNT_Bac,ĐBP (Tây) -> XVNT (Bắc),Ket_noi_trung_tam,150,0,0.0,False
+E41,Ra_XVNT_Bac,T,Xô Viết Nghệ Tĩnh (Về Cầu Bình Triệu),Cua_ra,1400,1400,100.0,True
+E42,Ra_XVNT_Nam,T,Xô Viết Nghệ Tĩnh (Về Thị Nghè / Q1),Cua_ra,1500,1500,100.0,True
+E43,Ra_DBP_Dong,T,Điện Biên Phủ (Về Cầu Sài Gòn),Cua_ra,1300,1300,100.0,True
+E44,Ra_DBP_Tay,T,Điện Biên Phủ (Về Vòng xoay ĐBP),Cua_ra,1300,1300,100.0,True
