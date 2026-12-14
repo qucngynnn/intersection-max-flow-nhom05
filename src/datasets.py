@@ -29,6 +29,21 @@ def load_hang_xanh_dataframe(csv_path: str = DEFAULT_CSV_PATH) -> pd.DataFrame:
     return pd.read_csv(csv_path, encoding="utf-8-sig")
 
 
+def get_peak_demand_stats(csv_path: str = DEFAULT_CSV_PATH) -> dict:
+    """Tổng hợp nhu cầu lưu lượng giờ cao điểm theo từng cửa vào và toàn nút giao."""
+    df = load_hang_xanh_dataframe(csv_path)
+    by_edge = {}
+    if "luu_luong_cao_diem_xe_gio" in df.columns:
+        for _, row in df.iterrows():
+            val = row["luu_luong_cao_diem_xe_gio"]
+            if pd.notna(val) and float(val) > 0:
+                by_edge[str(row["ma_canh"]).strip()] = int(val)
+    return {
+        "total_peak_demand": sum(by_edge.values()),
+        "by_edge": by_edge,
+    }
+
+
 def build_network_from_scenario(
     scenario_key: str = "hien_trang",
     csv_path: str = DEFAULT_CSV_PATH

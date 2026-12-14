@@ -1,3 +1,5 @@
-# Lõi thuật toán (src/), main.py và tests/test_all.py chạy trực tiếp trên Python 3.10+ chuẩn.
-# Thư viện tuỳ chọn dưới đây chỉ dùng để đối chiếu chéo kết quả (không bắt buộc):
+# Lõi thuật toán (models.py, solver.py, checker.py) chạy trên Python 3.10+ chuẩn.
+# datasets.py và main.py sử dụng pandas để đọc/xuất CSV:
+pandas>=2.0.0
+# Thư viện tuỳ chọn dùng khi muốn đối chiếu chéo thêm với NetworkX (không bắt buộc):
 networkx>=3.2.1

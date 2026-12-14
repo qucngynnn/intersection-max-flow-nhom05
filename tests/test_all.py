@@ -1,7 +1,11 @@
 # Phụ trách: Nguyễn Tấn Quốc
 # Vai trò: Unit test kiểm chứng tự động
 import unittest
-from src.datasets import build_custom_expanded_scenario, build_network_from_scenario
+from src.datasets import (
+    build_custom_expanded_scenario,
+    build_network_from_scenario,
+    get_peak_demand_stats,
+)
 from src.solver import MaxFlowSolver
 from src.checker import FlowChecker
 
@@ -14,6 +18,8 @@ class TestHangXanhMaxFlow(unittest.TestCase):
         self.assertGreaterEqual(net.num_edges, 40)
         self.assertEqual(net.num_vertices, 22)
         self.assertEqual(net.num_edges, 44)
+        peak = get_peak_demand_stats()
+        self.assertEqual(peak["total_peak_demand"], 8350)
 
     def test_scenario_0_hien_trang(self):
         net = build_network_from_scenario("hien_trang")
@@ -26,12 +32,18 @@ class TestHangXanhMaxFlow(unittest.TestCase):
         self.assertTrue(report.is_valid, msg=f"Lỗi kiểm định: {report.errors}")
         self.assertEqual({e.edge_id for e in res_bfs.min_cut_edges}, {"E41", "E42", "E43", "E44"})
 
-    def test_scenario_1_and_2_improvements(self):
-        for sc in ("cai_tao_1", "cai_tao_2"):
-            net = build_network_from_scenario(sc)
-            res = MaxFlowSolver.solve_edmonds_karp(net)
-            self.assertEqual(res.max_flow, 8050)
-            self.assertTrue(FlowChecker.verify(net, res).is_valid)
+    def test_scenario_1_and_2_improvements_and_bottleneck_shift(self):
+        net1 = build_network_from_scenario("cai_tao_1")
+        res1 = MaxFlowSolver.solve_edmonds_karp(net1)
+        net2 = build_network_from_scenario("cai_tao_2")
+        res2 = MaxFlowSolver.solve_edmonds_karp(net2)
+
+        self.assertEqual(res1.max_flow, 8050)
+        self.assertEqual(res2.max_flow, 8050)
+        self.assertTrue(FlowChecker.verify(net1, res1).is_valid)
+        self.assertTrue(FlowChecker.verify(net2, res2).is_valid)
+        self.assertEqual(len(res1.min_cut_edges), 12)
+        self.assertLess(res2.augmenting_steps, res1.augmenting_steps)
 
     def test_custom_expanded_scenario(self):
         net_exp = build_custom_expanded_scenario("cai_tao_2", extra_lane_boost=300)
